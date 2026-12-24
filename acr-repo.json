@@ -5,12 +5,12 @@
     {
       "folderName": "SamuraiAI",
       "packageId": "AEAssist.ACR.SamuraiAI",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "contractVersion": 2,
-      "displayName": "Samurai AI · Third Eye Preview (AE 1.4.2)",
-      "description": "Samurai AI / Third Eye Preview / AE 1.4.2",
-      "downloadUrl": "https://raw.githubusercontent.com/leahana/AEAssist-Samurai-Preview/main/f7eaa2c1449dc61840f78d6695df8bbfb5f01a3d4dcb01ef73fd94aababea584.zip",
-      "sha256": "f7eaa2c1449dc61840f78d6695df8bbfb5f01a3d4dcb01ef73fd94aababea584"
+      "displayName": "SamuraiAI · Preview (AE 1.4.2)",
+      "description": "Third Eye diagnostics / AE 1.4.2",
+      "downloadUrl": "https://raw.githubusercontent.com/leahana/AEAssist-Samurai-Preview/main/1648f7b09f60b70a9ad64ff60ae6044f0121f614ce67b717c36352e263dacb1f.zip",
+      "sha256": "1648f7b09f60b70a9ad64ff60ae6044f0121f614ce67b717c36352e263dacb1f"
     }
   ]
 }
