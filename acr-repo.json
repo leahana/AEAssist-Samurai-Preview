@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Samurai AI / Third Eye Preview / AE 1.4.2",
+  "packages": [
+    {
+      "folderName": "SamuraiAI",
+      "packageId": "AEAssist.ACR.SamuraiAI",
+      "version": "0.0.2",
+      "contractVersion": 2,
+      "displayName": "Samurai AI · Third Eye Preview (AE 1.4.2)",
+      "description": "Samurai AI / Third Eye Preview / AE 1.4.2",
+      "downloadUrl": "https://raw.githubusercontent.com/leahana/AEAssist-Samurai-Preview/main/f7eaa2c1449dc61840f78d6695df8bbfb5f01a3d4dcb01ef73fd94aababea584.zip",
+      "sha256": "f7eaa2c1449dc61840f78d6695df8bbfb5f01a3d4dcb01ef73fd94aababea584"
+    }
+  ]
+}
