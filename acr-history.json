@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "jobs": {
+    "SamuraiAI": {
+      "current": "0.0.2",
+      "versions": [
+        {
+          "version": "0.0.2",
+          "packageId": "AEAssist.ACR.SamuraiAI",
+          "contractVersion": 2,
+          "displayName": "Samurai AI · Third Eye Preview (AE 1.4.2)",
+          "description": "Samurai AI / Third Eye Preview / AE 1.4.2",
+          "sha256": "f7eaa2c1449dc61840f78d6695df8bbfb5f01a3d4dcb01ef73fd94aababea584",
+          "previous": null
+        }
+      ]
+    }
+  }
+}
